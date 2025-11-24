@@ -1,0 +1,14 @@
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\bin\Debug\net9.0\Matmaluongtu.exe
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\bin\Debug\net9.0\Matmaluongtu.deps.json
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\bin\Debug\net9.0\Matmaluongtu.runtimeconfig.json
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\bin\Debug\net9.0\Matmaluongtu.dll
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\bin\Debug\net9.0\Matmaluongtu.pdb
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.AssemblyInfoInputs.cache
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.AssemblyInfo.cs
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.csproj.CoreCompileInputs.cache
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.dll
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\refint\Matmaluongtu.dll
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.pdb
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\Matmaluongtu.genruntimeconfig.cache
+C:\Users\admin\source\repos\Matmaluongtu\Matmaluongtu\obj\Debug\net9.0\ref\Matmaluongtu.dll
